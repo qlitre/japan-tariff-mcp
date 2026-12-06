@@ -12,7 +12,7 @@
     "agents": "^0.0.93",
     "dotenv": "^17.4.2",
     "drizzle-orm": "^0.45.4",
-    "hono": "^4.13.14",
+    "hono": "^4.13.23",
     "zod": "^4.6.5"
   },
   "devDependencies": {
