@@ -1022,10 +1022,10 @@ hasown@^2.0.4:
   dependencies:
     function-bind "^1.1.2"
 
-hono@^4.13.23:
-  version "4.13.23"
-  resolved "https://registry.yarnpkg.com/hono/-/hono-4.13.23.tgz#de26c7b53684a338cf688046f5db346cf8da3432"
-  integrity sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==
+hono@^5.0.3:
+  version "5.0.3"
+  resolved "https://registry.yarnpkg.com/hono/-/hono-5.0.3.tgz#c183433da209283375eebd0e351c081f4473466e"
+  integrity sha512-2xMH6gh8+aX9cAOtx+IflNZIwEHP5tvs7ENACWW07kyAIAdSqKl3XkfcTvZLfIgmAuPvhOSVcCW6toMOMpHANw==
 
 http-errors@2.0.0, http-errors@^2.0.0:
   version "2.0.0"
