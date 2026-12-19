@@ -11,16 +11,18 @@ This is a Cloudflare Workers application that implements an MCP (Model Context P
 ### Architecture
 
 - **Framework**: Hono.js for HTTP routing
-- **Runtime**: Cloudflare Workers with Durable Objects
-- **MCP Integration**: Uses `@modelcontextprotocol/sdk` and `agents/mcp` for MCP server functionality
+- **Runtime**: Cloudflare Workers
+- **MCP Integration**: Uses `@modelcontextprotocol/server` (`McpServer` + `WebStandardStreamableHTTPServerTransport`)
 - **Data**: Tariff data stored as JSON files in `src/tariffdata/` (96 chapters, 15,450+ items)
 - **Type Safety**: TypeScript with strict configuration
 
 ### Key Components
 
-- `src/index.ts`: Main application entry point with MyMCP class extending McpAgent
+- `src/index.ts`: Main application entry point
+- `src/mcp.ts`: MCP server and tool registration
+- `src/tariff-service.ts`: Tariff data search logic
 - `src/tariffdata/`: Contains tariff data JSON files (j_01 through j_97)
-- `wrangler.jsonc`: Cloudflare Workers configuration with Durable Objects setup
+- `wrangler.jsonc`: Cloudflare Workers configuration
 
 ## Development Commands
 
@@ -40,17 +42,10 @@ npm run cf-typegen
 
 ## MCP Implementation Details
 
-The application exposes MCP tools at the `/mcp` endpoint. The `MyMCP` class:
-
-- Extends `McpAgent<Env>`
-- Registers tools in the `init()` method
-- Currently implements `searchTariff` tool with keyword parameter
-- Uses Zod for parameter validation
+The application exposes MCP tools at the `/mcp` endpoint. `src/mcp.ts` creates an `McpServer`, registers tools, and serves them via `WebStandardStreamableHTTPServerTransport`. Zod is used for parameter validation.
 
 ## Cloudflare Workers Configuration
 
-- Uses Durable Objects with `MyMCP` class
-- SQLite classes migration configured for free tier
 - Node.js compatibility enabled
 - Observability enabled
 

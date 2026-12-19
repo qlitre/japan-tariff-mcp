@@ -9,9 +9,6 @@
   },
   "dependencies": {
     "@modelcontextprotocol/server": "^2.4.0",
-    "agents": "^0.0.93",
-    "dotenv": "^17.4.2",
-    "drizzle-orm": "^0.45.4",
     "hono": "^5.0.3",
     "zod": "^4.6.7"
   },
