@@ -7,7 +7,7 @@ import json
 import time
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-VERSION = '2026_10_31'
+VERSION = '2026_12_03'
 
 
 def extract_level(td) -> int:
