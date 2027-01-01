@@ -700,10 +700,10 @@ hasown@^2.0.4:
   dependencies:
     function-bind "^1.1.2"
 
-hono@^5.0.3:
-  version "5.0.3"
-  resolved "https://registry.yarnpkg.com/hono/-/hono-5.0.3.tgz#c183433da209283375eebd0e351c081f4473466e"
-  integrity sha512-2xMH6gh8+aX9cAOtx+IflNZIwEHP5tvs7ENACWW07kyAIAdSqKl3XkfcTvZLfIgmAuPvhOSVcCW6toMOMpHANw==
+hono@^5.0.6:
+  version "5.0.6"
+  resolved "https://registry.yarnpkg.com/hono/-/hono-5.0.6.tgz#0d9cb5f0e9e35046a2ba473c47151049eff8ed9d"
+  integrity sha512-1mYlei4WmYX7vg/+hN1Ok4MLmC2U6quQBOG4xBfwVIuAzmfWMckdF8N7oNqRNZrsGLF7iuhMvvxt660gf/C5SQ==
 
 humanize-ms@^1.2.1:
   version "1.2.1"
